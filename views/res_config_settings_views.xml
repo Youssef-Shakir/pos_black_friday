@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_black_friday" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.pos.black.friday</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='pos_pricing_section']" position="inside">
+                <setting id="pos_black_friday" string="Black Friday (Buy 2, Pay 1)"
+                         help="For every two items in an order, the cheaper one is free. Applied when clicking Payment.">
+                    <field name="pos_black_friday_enabled"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>
